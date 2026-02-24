@@ -11,3 +11,4 @@ wheels/
 
 # Bootdev related
 game_state.jsonl
+game_events.jsonl
